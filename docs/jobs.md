@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, CALEA GIULESTI (CENTRUL COM. BRICOSTORE), NR.1-3, ET.2 |
 | Website | [https://bricostore.ro](https://bricostore.ro) |
 | Careers | [https://bricostore.ro/cariere](https://bricostore.ro/cariere) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-08T17:30:03.243015+00:00_
+_Generated: 2026-12-09T19:47:40.674840+00:00_
 
 ### agent comercial b2b
 
