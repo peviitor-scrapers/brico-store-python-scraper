@@ -14,7 +14,7 @@
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-16T01:47:44.329293+00:00_
+_Generated: 2026-12-16T16:32:22.865809+00:00_
 
 ### agent comercial b2b
 
